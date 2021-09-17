@@ -10,4 +10,4 @@ System.Boolean IsSingleton();
 
 #### See also
 [Singleton](https://github.com/Narumikazuchi/Common/wiki/Singleton)  
-[Singleton&lt;Type&gt;](https://github.com/Narumikazuchi/Common/wiki/Singleton#access)
+[Singleton&lt;Type&gt;.Instance](https://github.com/Narumikazuchi/Common/wiki/Singleton#access)

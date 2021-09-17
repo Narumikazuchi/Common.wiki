@@ -1,5 +1,5 @@
 # Extensions
-[Clamp](#clamp)  
+[Clamp](#clampt-t)  
 
 # Methods
 ## Clamp(T, T)

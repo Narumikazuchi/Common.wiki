@@ -1,15 +1,15 @@
 # Variants
-[EventHandler<TSender>](#eventhandler)  
-[EventHandler<TSender, TEventArgs>](#eventhandlertsender-teventargs)  
+[EventHandler&lt;TSender&gt;](#eventhandler)  
+[EventHandler&lt;TSender, TEventArgs&gt;](#eventhandlertsender-teventargs)  
 
-## EventHandler<TSender>
+## EventHandler&lt;TSender&gt;
 Represents the method that will handle an event without event data.  
 ```csharp
 delegate void EventHandler<TSender>([System.Diagnostics.CodeAnalysis.DisallowNull] TSender sender, 
                                     [System.Diagnostics.CodeAnalysis.MaybeNull] EventArgs? e);
 ```  
 
-## EventHandler<TSender, TEventArgs>
+## EventHandler&lt;TSender, TEventArgs&gt;
 Represents the method that will handle an event with certain event data.  
 ```csharp
 delegate void EventHandler<TSender>([System.Diagnostics.CodeAnalysis.DisallowNull] TSender sender, 

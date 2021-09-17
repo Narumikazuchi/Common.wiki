@@ -1,0 +1,10 @@
+# Extensions
+[Clamp](#clamp)  
+
+# Methods
+## Clamp(T, T)
+Returns the ```IComparable<T>``` clamped between the specified min and max value.  
+```csharp
+IComparable<T> Clamp(IComparable<T>,
+                     IComparable<T>);
+```

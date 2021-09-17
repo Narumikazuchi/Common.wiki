@@ -19,6 +19,7 @@ TType ToType<TConvertible, TType>(TConvertible)
 ## ToType&lt;TConvertible, TType&gt;(TConvertible, System.IFormatProvider)
 Converts the specified ```TConvertible``` into the ```TType``` type using the specified culture-specific formatting.  
 ```csharp
-TType ToType<TConvertible, TType>(TConvertible, System.IFormatProvider) 
+TType ToType<TConvertible, TType>(TConvertible, 
+                                  System.IFormatProvider) 
     where TConvertible : IConvertible<TType>;
 ```

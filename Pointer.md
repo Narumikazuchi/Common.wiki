@@ -92,7 +92,7 @@ T Value { get; set; }
 
 # Indexers
 ## this[System.Int32]
-Gets or sets the value of where the ```Pointer<T>``` at the specified index points at.  
+Gets or sets the value of where the ```Pointer<T>``` at the offset specified by the index points at.  
 ```csharp
 T this[System.Int32] { get; set; }
 ```

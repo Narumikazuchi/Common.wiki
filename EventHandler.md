@@ -1,6 +1,6 @@
 # Variants
-[EventHandler<TSender>](#EventHandler<TSender>)  
-[EventHandler<TSender, TEventArgs>](#EventHandler<TSender,-TEventArgs>)  
+[EventHandler<TSender>](#eventhandler)  
+[EventHandler<TSender, TEventArgs>](#eventhandler)  
 
 ## EventHandler<TSender>
 Represents the method that will handle an event without event data.  

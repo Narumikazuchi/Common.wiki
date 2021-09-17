@@ -1,7 +1,7 @@
 # Description
-Defines a method to convert the implementing type to the type ```Type```.  
+Defines a method to convert the implementing type to the type ```TType```.  
 ```csharp
-public interface IConvertible<Type>
+public interface IConvertible<TType>
 ```
 
 # Members
@@ -9,7 +9,7 @@ public interface IConvertible<Type>
 
 # Methods
 ## ToType(System.IFormatProvider?)
-Converts this instance into a new instance of ```Type``` with the same value using the specified culture-specific formatting.  
+Converts this instance into a new instance of ```TType``` with the same value using the specified culture-specific formatting.  
 ```csharp
-protected Type ToType(System.IFormatProvider?);
+protected TType ToType(System.IFormatProvider?);
 ```

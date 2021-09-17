@@ -1,2 +1,5 @@
 # Extensions
-[SanitizeForFilename](#sanitizeforfilename)
+[SanitizeForFilename](#sanitizeforfilename)  
+
+# Methods
+## SanitizeForFilename

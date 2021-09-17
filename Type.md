@@ -9,5 +9,5 @@ System.Boolean IsSingleton();
 ```
 
 #### See also
-[Singleton]()  
-[Singleton&lt;Type&gt;]()
+[Singleton](https://github.com/Narumikazuchi/Common/wiki/Singleton)  
+[Singleton&lt;Type&gt;](https://github.com/Narumikazuchi/Common/wiki/Singleton#static)

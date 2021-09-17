@@ -1,5 +1,5 @@
 # Variants
-[EventHandler&lt;TSender&gt;](#eventhandler)  
+[EventHandler&lt;TSender&gt;](#eventhandlertsender)  
 [EventHandler&lt;TSender, TEventArgs&gt;](#eventhandlertsender-teventargs)  
 
 ## EventHandler&lt;TSender&gt;

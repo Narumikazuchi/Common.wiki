@@ -55,13 +55,15 @@ Pointer<T> operator --(Pointer<T>);
 ## +(Pointer&lt;T&gt;, System.Int64)
 Increments the ```Pointer<T>``` position by the specified amount and returns the new ```Pointer<T>```.  
 ```csharp
-Pointer<T> operator +(Pointer<T>, System.Int64);
+Pointer<T> operator +(Pointer<T>, 
+                      System.Int64);
 ```
 
 ## -(Pointer&lt;T&gt;, System.Int64)
 Decrements the ```Pointer<T>``` position by the specified amount and returns the new ```Pointer<T>```.  
 ```csharp
-Pointer<T> operator -(Pointer<T>, System.Int64);
+Pointer<T> operator -(Pointer<T>, 
+                      System.Int64);
 ```
 
 ## implicit Pointer&lt;T&gt;(System.IntPtr)

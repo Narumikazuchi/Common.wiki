@@ -5,10 +5,12 @@ public unsafe struct Pointer<T>
 ```  
 
 # Constructors
+## Defined
 [Pointer(void*)](#pointervoid)  
 [Pointer(System.IntPtr)](#pointersystemintptr)
 
 # Members
+## Defined
 [AddressOf(ref T)](#addressofref-t)  
 [++(Pointer&lt;T&gt;)](#pointert)  
 [--(Pointer&lt;T&gt;)](#--pointert)  

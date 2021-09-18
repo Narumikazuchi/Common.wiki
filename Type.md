@@ -1,5 +1,5 @@
 # Extensions
-[IsSingleton](#issingleton)  
+[IsSingleton()](#issingleton)  
 
 # Methods
 ## IsSingleton()

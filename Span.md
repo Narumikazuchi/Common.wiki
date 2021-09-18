@@ -5,6 +5,7 @@ public readonly struct Span
 ```
 
 # Members
+## Defined
 [Span(System.Int32, System.Int32)](#spansystemint32-systemint32)  
 [Begin](#begin)  
 [End](#end)  

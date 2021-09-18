@@ -1,3 +1,6 @@
+<em>Assembly: Narumikazuchi.dll</em>  
+<em>Namespace: Narumikazuchi</em>  
+  
 # Description
 Represents a reference to a struct or a reference to a reference for a class.  
 ```csharp

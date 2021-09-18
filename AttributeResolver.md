@@ -5,6 +5,7 @@ public static class AttributeResolver
 ```
 
 # Members
+## Defined
 [FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.Assembly)](#fetchallattributessystemreflectionassembly)  
 [FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#fetchallattributessystemreflectionmemberinfo)  
 [FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchallattributessystemreflectionparameterinfo)  

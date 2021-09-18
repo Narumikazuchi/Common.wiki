@@ -22,4 +22,7 @@ Converts the specified ```TConvertible``` into the ```TType``` type using the sp
 TType ToType<TConvertible, TType>(TConvertible, 
                                   System.IFormatProvider) 
     where TConvertible : IConvertible<TType>;
-```
+```  
+
+#### See also
+[IConvertible](https://github.com/Narumikazuchi/Common/wiki/IConvertible)

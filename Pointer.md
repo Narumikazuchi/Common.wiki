@@ -4,13 +4,10 @@ Represents a reference to a struct or a reference to a reference for a class.
 public unsafe struct Pointer<T>
 ```  
 
-# Constructors
+# Members
 ## Defined
 [Pointer(void*)](#pointervoid)  
 [Pointer(System.IntPtr)](#pointersystemintptr)
-
-# Members
-## Defined
 [AddressOf(ref T)](#addressofref-t)  
 [++(Pointer&lt;T&gt;)](#pointert)  
 [--(Pointer&lt;T&gt;)](#--pointert)  

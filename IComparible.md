@@ -1,3 +1,7 @@
+<em>Assembly: Narumikazuchi.dll</em>  
+<em>Namespace: Narumikazuchi</em>  
+<em>Class: System_Extensions</em>  
+  
 # Extensions
 [Clamp(T, T)](#clampt-t)  
 

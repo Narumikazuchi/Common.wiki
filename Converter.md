@@ -1,3 +1,6 @@
+<em>Assembly: Narumikazuchi.dll</em>  
+<em>Namespace: Narumikazuchi</em>  
+  
 # Description
 Converts types that implement the ```IConvertible<TType>``` interface.  
 ```csharp

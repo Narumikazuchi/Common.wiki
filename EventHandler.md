@@ -1,3 +1,6 @@
+<em>Assembly: Narumikazuchi.dll</em>  
+<em>Namespace: Narumikazuchi</em>  
+  
 # Variants
 [EventHandler&lt;TSender&gt;](#eventhandlertsender)  
 [EventHandler&lt;TSender, TEventArgs&gt;](#eventhandlertsender-teventargs)  

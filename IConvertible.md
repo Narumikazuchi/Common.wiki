@@ -13,4 +13,7 @@ public interface IConvertible<TType>
 Converts this instance into a new instance of ```TType``` with the same value using the specified culture-specific formatting.  
 ```csharp
 protected TType ToType(System.IFormatProvider?);
-```
+```  
+
+#### See also
+[Converter](https://github.com/Narumikazuchi/Common/wiki/Converter)

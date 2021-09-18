@@ -4,7 +4,7 @@ Provides derived classes with a way to force the singleton pattern.
 public abstract class Singleton
 ```
 
-# Constructors
+# Members
 ## Defined
 [Singleton()](#singleton)  
 
@@ -41,4 +41,4 @@ public void DoSomething()
     FooBar foo = Singleton<FooBar>.Instance;
     ...
 }
-```
+```  

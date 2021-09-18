@@ -1,3 +1,6 @@
+<em>Assembly: Narumikazuchi.dll</em>  
+<em>Namespace: Narumikazuchi</em>  
+  
 # Description
 Provides derived classes with a way to force the singleton pattern.  
 ```csharp

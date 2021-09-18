@@ -1,3 +1,6 @@
+<em>Assembly: Narumikazuchi.dll</em>  
+<em>Namespace: Narumikazuchi</em>  
+  
 # Description
 Checks if a custom attribute is defined or fetches the custom attributes applied to a type, method, parameter etc.  
 ```csharp

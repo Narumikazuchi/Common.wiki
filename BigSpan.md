@@ -5,6 +5,7 @@ public readonly struct BigSpan
 ```
 
 # Members
+## Defined
 [BigSpan(System.Int64, System.Int64)](#spansystemint64-systemint64)  
 [Begin](#begin)  
 [End](#end)  

@@ -4,7 +4,8 @@ Provides derived classes with a way to force the singleton pattern.
 public abstract class Singleton
 ```
 
-# Members
+# Constructors
+## Defined
 [Singleton()](#singleton)  
 
 # Constructors

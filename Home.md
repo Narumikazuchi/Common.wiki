@@ -1,8 +1,22 @@
 ![Logo](https://github.com/Narumikazuchi/Common/blob/master/logo.png)
 
-# Utility Library
-This library originally contained all classes that I used in my projects more than once. I made them universal instead of being hardcoded for the project in question and added them to the library in order to reuse them whenever needed. With time the library grew and not all aspects were needed in every project. That's when I decided to split them into organized individual pieces and also publish them on github as well as nuget.org.
+# Description
+This library contains some of the functionality that fits no other category but 'commonly used'. So these functions have been combined into this project for usage in derived projects and libraries.
 
-# Common
-The common library hold those features, that I think are independed and can get used everywhere. While some features are strictly speaking no longer needed, like the EnumValidator<TEnum> class, I leave them in for my own convinience.
-
+## Contents
+[AlphanumericVersion](https://github.com/Narumikazuchi/Common/wiki/AlphanumericVersion)  
+[AttributeResolver](https://github.com/Narumikazuchi/Common/wiki/AttributeResolver)  
+[Converter](https://github.com/Narumikazuchi/Common/wiki/Converter)  
+[EnumEnumerator](https://github.com/Narumikazuchi/Common/wiki/EnumEnumerator)  
+[EqualityComparison](https://github.com/Narumikazuchi/Common/wiki/EqualityComparison)  
+[EventHandler](https://github.com/Narumikazuchi/Common/wiki/EventHandler)  
+[ExceptionHelpers](https://github.com/Narumikazuchi/Common/wiki/ExceptionHelpers)  
+[ExceptionInformation](https://github.com/Narumikazuchi/Common/wiki/ExceptionInformation)  
+[FunctionCallInformation](https://github.com/Narumikazuchi/Common/wiki/FunctionCallInformation)  
+[IConvertible&lt;TType&gt;](https://github.com/Narumikazuchi/Common/wiki/IConvertible%601)  
+[ImpossibleState](https://github.com/Narumikazuchi/Common/wiki/ImpossibleState)  
+[ISynchronized](https://github.com/Narumikazuchi/Common/wiki/ISynchronized)  
+[NotAllowed](https://github.com/Narumikazuchi/Common/wiki/NotAllowed)  
+[Pointer&lt;T&gt;](https://github.com/Narumikazuchi/Common/wiki/Pointer%601)  
+[Primes](https://github.com/Narumikazuchi/Common/wiki/Primes)  
+[System_Extensions](https://github.com/Narumikazuchi/Common/wiki/System_Extensions)  

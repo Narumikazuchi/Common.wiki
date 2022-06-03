@@ -9,13 +9,13 @@
 Represents the method that will handle an event without event data.  
 ```csharp
 public delegate void EventHandler<TSender>(TSender? sender, 
-                                           EventArgs? e);
+                                           EventArgs? eventArgs);
 ```  
 
 ## EventHandler&lt;TSender, TEventArgs&gt;
 Represents the method that will handle an event with certain event data.  
 ```csharp
 public delegate void EventHandler<TSender, TEventArgs>(TSender? sender, 
-                                                       TEventArgs? e)
+                                                       TEventArgs? eventArgs)
     where TEventArgs : EventArgs;
 ```

@@ -84,7 +84,7 @@ public static System.Boolean TryParse(System.String, out AlphanumericVersion);
 Parses the specified string into a new ```AlphanumericVersion``` instance.  
 Inherited from ```System.IParseable<T>```.  
 ```csharp
-public static System.BooleanParse(System.String, System.IFormatProvider, out AlphanumericVersion);
+public static System.Boolean Parse(System.String, System.IFormatProvider, out AlphanumericVersion);
 ```  
 
 # Properties

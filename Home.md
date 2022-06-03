@@ -1,4 +1,4 @@
-![Logo](https://github.com/Narumikazuchi/Common/blob/master/logo.png)
+![Logo](https://github.com/Narumikazuchi/Common/blob/release/logo.png)
 
 # Description
 This library contains some of the functionality that fits no other category but 'commonly used'. So these functions have been combined into this project for usage in derived projects and libraries.

@@ -23,7 +23,7 @@ public TType ToType<TConvertible, TResult>(TConvertible)
 Converts the specified ```TConvertible``` into the ```TResult``` type using the specified culture-specific formatting.  
 ```csharp
 public TType ToType<TConvertible, TResult>(TConvertible, 
-                                    System.IFormatProvider) 
+                                           System.IFormatProvider) 
     where TConvertible : IConvertible<TResult>;
 ```  
 

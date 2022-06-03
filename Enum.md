@@ -10,5 +10,5 @@
 Enumerates through all flags that are set in the input ```TEnum```.  
 ```csharp
 public System.Collections.Generic.IEnumerable<TEnum> EnumerateFlags<TEnum>(this TEnum enumValue)
-    where TEnum : Enum;
+    where TEnum : System.Enum;
 ```

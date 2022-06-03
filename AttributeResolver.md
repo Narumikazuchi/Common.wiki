@@ -23,54 +23,54 @@ public static class AttributeResolver
 ## FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.Assembly)
 Fetches all attributes of type 'TAttribute' from the specified System.Reflection.Assembly.  
 ```csharp
-public System.Collections.Generic.IEnumerable<TAttribute> FetchAllAttributes<TAttribute>(System.Reflection.Assembly assembly)
+public System.Collections.Generic.IEnumerable<TAttribute> FetchAllAttributes<TAttribute>(System.Reflection.Assembly)
     where TAttribute : System.Attribute;
 ```
 ## FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.MemberInfo)
 Fetches all attributes of type 'TAttribute' from the specified System.Reflection.MemberInfo.  
 ```csharp
-public System.Collections.Generic.IEnumerable<TAttribute> FetchAllAttributes<TAttribute>(System.Reflection.MemberInfo member)
+public System.Collections.Generic.IEnumerable<TAttribute> FetchAllAttributes<TAttribute>(System.Reflection.MemberInfo)
     where TAttribute : System.Attribute;
 ```
 ## FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.ParameterInfo)
 Fetches all attributes of type 'TAttribute' from the specified System.Reflection.ParameterInfo.  
 ```csharp
-public System.Collections.Generic.IEnumerable<TAttribute> FetchAllAttributes<TAttribute>(System.Reflection.ParameterInfo parameter)
+public System.Collections.Generic.IEnumerable<TAttribute> FetchAllAttributes<TAttribute>(System.Reflection.ParameterInfo)
     where TAttribute : System.Attribute;
 ```
 ## FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.Assembly)
 Fetches the only allowed attribute of type 'TAttribute' from the specified System.Reflection.Assembly.  
 ```csharp
-public TAttribute FetchOnlyAllowedAttribute<TAttribute>(System.Reflection.Assembly assembly)
+public TAttribute FetchOnlyAllowedAttribute<TAttribute>(System.Reflection.Assembly)
     where TAttribute : System.Attribute;
 ```
 ## FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.MemberInfo)
 Fetches the only allowed attribute of type 'TAttribute' from the specified System.Reflection.MemberInfo.  
 ```csharp
-public TAttribute FetchOnlyAllowedAttribute<TAttribute>(System.Reflection.MemberInfo member)
+public TAttribute FetchOnlyAllowedAttribute<TAttribute>(System.Reflection.MemberInfo)
     where TAttribute : System.Attribute;
 ```
 ## FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)
 Fetches the only allowed attribute of type 'TAttribute' from the specified System.Reflection.ParameterInfo.  
 ```csharp
-public TAttribute FetchOnlyAllowedAttribute<TAttribute>(System.Reflection.ParameterInfo parameter)
+public TAttribute FetchOnlyAllowedAttribute<TAttribute>(System.Reflection.ParameterInfo)
     where TAttribute : System.Attribute;
 ```
 ## HasAttribute&lt;TAttribute&gt;(System.Reflection.Assembly)
 Checks if the specified System.Reflection.Assembly has at least one 'TAttribute' defined.  
 ```csharp
-public System.Boolean HasAttribute<TAttribute>(System.Reflection.Assembly assembly)
+public System.Boolean HasAttribute<TAttribute>(System.Reflection.Assembly)
     where TAttribute : System.Attribute;
 ```
 ## HasAttribute&lt;TAttribute&gt;(System.Reflection.MemberInfo)
 Checks if the specified System.Reflection.MemberInfohas at least one 'TAttribute' defined.  
 ```csharp
-public System.Boolean HasAttribute<TAttribute>(System.Reflection.MemberInfo member)
+public System.Boolean HasAttribute<TAttribute>(System.Reflection.MemberInfo)
     where TAttribute : System.Attribute;
 ```
 ## HasAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)
 Checks if the specified System.Reflection.ParameterInfohas at least one 'TAttribute' defined.  
 ```csharp
-public System.Boolean HasAttribute<TAttribute>(System.Reflection.ParameterInfo parameter)
+public System.Boolean HasAttribute<TAttribute>(System.Reflection.ParameterInfo)
     where TAttribute : System.Attribute;
 ```

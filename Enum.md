@@ -9,6 +9,6 @@
 ## EnumerateFlags&lt;TEnum&gt;()
 Enumerates through all flags that are set in the input ```TEnum```.  
 ```csharp
-publicstatic  System.Collections.Generic.IEnumerable<TEnum> EnumerateFlags<TEnum>(this TEnum enumValue)
+public static System.Collections.Generic.IEnumerable<TEnum> EnumerateFlags<TEnum>(this TEnum enumValue)
     where TEnum : System.Enum;
 ```

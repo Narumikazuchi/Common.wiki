@@ -9,15 +9,15 @@ public static class AttributeResolver
 
 # Members
 ## Defined
-[FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.Assembly)](#fetchallattributessystemreflectionassembly)  
-[FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#fetchallattributessystemreflectionmemberinfo)  
-[FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchallattributessystemreflectionparameterinfo)  
-[FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchsingleattributesystemreflectionparameterinfo)  
-[FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#fetchsingleattributesystemreflectionmemberinfo)  
-[FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchsingleattributesystemreflectionparameterinfo)  
-[HasAttribute&lt;TAttribute&gt;(System.Reflection.Assembly)](#hasattributesystemreflectionassembly)  
-[HasAttribute&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#hasattributesystemreflectionmemberinfo)  
-[HasAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#hasattributesystemreflectionparameterinfo)  
+[FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.Assembly)](#fetchallattributestattributesystemreflectionassembly)  
+[FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#fetchallattributestattributesystemreflectionmemberinfo)  
+[FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchallattributestattributesystemreflectionparameterinfo)  
+[FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchsingleattributetattributesystemreflectionparameterinfo)  
+[FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#fetchsingleattributetattributesystemreflectionmemberinfo)  
+[FetchSingleAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#fetchsingleattributetattributesystemreflectionparameterinfo)  
+[HasAttribute&lt;TAttribute&gt;(System.Reflection.Assembly)](#hasattributetattributesystemreflectionassembly)  
+[HasAttribute&lt;TAttribute&gt;(System.Reflection.MemberInfo)](#hasattributetattributesystemreflectionmemberinfo)  
+[HasAttribute&lt;TAttribute&gt;(System.Reflection.ParameterInfo)](#hasattributetattributesystemreflectionparameterinfo)  
 
 # Methods
 ## FetchAllAttributes&lt;TAttribute&gt;(System.Reflection.Assembly)

@@ -13,7 +13,7 @@ This library contains some of the functionality that fits no other category but 
 [ExceptionHelpers](https://github.com/Narumikazuchi/Common/wiki/ExceptionHelpers)  
 [ExceptionInformation](https://github.com/Narumikazuchi/Common/wiki/ExceptionInformation)  
 [FunctionCallInformation](https://github.com/Narumikazuchi/Common/wiki/FunctionCallInformation)  
-[IConvertible&lt;TType&gt;](https://github.com/Narumikazuchi/Common/wiki/IConvertible%601)  
+[IConvertible&lt;TResult&gt;](https://github.com/Narumikazuchi/Common/wiki/IConvertible%601)  
 [ImpossibleState](https://github.com/Narumikazuchi/Common/wiki/ImpossibleState)  
 [ISynchronized](https://github.com/Narumikazuchi/Common/wiki/ISynchronized)  
 [NotAllowed](https://github.com/Narumikazuchi/Common/wiki/NotAllowed)  

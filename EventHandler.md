@@ -8,14 +8,14 @@
 ## EventHandler&lt;TSender&gt;
 Represents the method that will handle an event without event data.  
 ```csharp
-delegate void EventHandler<TSender>([System.Diagnostics.CodeAnalysis.DisallowNull] TSender sender, 
-                                    [System.Diagnostics.CodeAnalysis.MaybeNull] EventArgs? e);
+public delegate void EventHandler<TSender>([System.Diagnostics.CodeAnalysis.MaybeNull] TSender? sender, 
+                                           [System.Diagnostics.CodeAnalysis.MaybeNull] EventArgs? e);
 ```  
 
 ## EventHandler&lt;TSender, TEventArgs&gt;
 Represents the method that will handle an event with certain event data.  
 ```csharp
-delegate void EventHandler<TSender>([System.Diagnostics.CodeAnalysis.DisallowNull] TSender sender, 
-                                    [System.Diagnostics.CodeAnalysis.MaybeNull] TEventArgs? e)
+public delegate void EventHandler<TSender, TEventArgs>([System.Diagnostics.CodeAnalysis.MaybeNull] TSender? sender, 
+                                                       [System.Diagnostics.CodeAnalysis.MaybeNull] TEventArgs? e)
     where TEventArgs : EventArgs;
 ```

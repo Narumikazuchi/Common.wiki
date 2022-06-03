@@ -5,18 +5,18 @@
 Represents a version instance that is not limited to numbers but instead allows for alphanumeric characters to be used.  
 ```csharp
 public readonly struct AlphanumericVersion :
-    ICloneable,
-    IComparable,
-    IComparable<AlphanumericVersion>,
+    System.ICloneable,
+    System.IComparable,
+    System.IComparable<AlphanumericVersion>,
 #if PREVIEW
-    IEqualityOperators<AlphanumericVersion, AlphanumericVersion>,
+    System.IEqualityOperators<AlphanumericVersion, AlphanumericVersion>,
 #endif
-    IEquatable<AlphanumericVersion>,
+    System.IEquatable<AlphanumericVersion>,
 #if PREVIEW
-    IParseable<AlphanumericVersion>,
+    System.IParseable<AlphanumericVersion>,
 #endif
-    IStructuralComparable,
-    IStructuralEquatable
+    System.Collections.IStructuralComparable,
+    System.Collections.IStructuralEquatable
 ```
 
 # Members

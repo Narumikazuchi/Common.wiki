@@ -15,14 +15,14 @@ public static class Converter
 ## ToType&lt;TConvertible, TResult&gt;(TConvertible)
 Converts the specified ```TConvertible``` into the ```TResult``` type.  
 ```csharp
-TType ToType<TConvertible, TResult>(TConvertible) 
+public TType ToType<TConvertible, TResult>(TConvertible) 
     where TConvertible : IConvertible<TResult>;
 ```
 
 ## ToType&lt;TConvertible, TResult&gt;(TConvertible, System.IFormatProvider)
 Converts the specified ```TConvertible``` into the ```TResult``` type using the specified culture-specific formatting.  
 ```csharp
-TType ToType<TConvertible, TResult>(TConvertible, 
+public TType ToType<TConvertible, TResult>(TConvertible, 
                                     System.IFormatProvider) 
     where TConvertible : IConvertible<TResult>;
 ```  

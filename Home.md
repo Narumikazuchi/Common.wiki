@@ -19,4 +19,4 @@ This library contains some of the functionality that fits no other category but 
 [NotAllowed](https://github.com/Narumikazuchi/Common/wiki/NotAllowed)  
 [Pointer&lt;T&gt;](https://github.com/Narumikazuchi/Common/wiki/Pointer%601)  
 [Primes](https://github.com/Narumikazuchi/Common/wiki/Primes)  
-[System_Extensions](https://github.com/Narumikazuchi/Common/wiki/System_Extensions)  
+[String](https://github.com/Narumikazuchi/Common/wiki/String)  

@@ -10,7 +10,7 @@ This library contains some of the functionality that fits no other category but 
 [EnumEnumerator](https://github.com/Narumikazuchi/Common/wiki/EnumEnumerator)  
 [EqualityComparison](https://github.com/Narumikazuchi/Common/wiki/EqualityComparison)  
 [EventHandler](https://github.com/Narumikazuchi/Common/wiki/EventHandler)  
-[ExceptionHelpers](https://github.com/Narumikazuchi/Common/wiki/ExceptionHelpers)  
+[Exception](https://github.com/Narumikazuchi/Common/wiki/Exception)  
 [ExceptionInformation](https://github.com/Narumikazuchi/Common/wiki/ExceptionInformation)  
 [FunctionCallInformation](https://github.com/Narumikazuchi/Common/wiki/FunctionCallInformation)  
 [IConvertible&lt;TResult&gt;](https://github.com/Narumikazuchi/Common/wiki/IConvertible%601)  

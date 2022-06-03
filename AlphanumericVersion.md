@@ -8,9 +8,13 @@ public readonly struct AlphanumericVersion :
     ICloneable,
     IComparable,
     IComparable<AlphanumericVersion>,
+#if PREVIEW
     IEqualityOperators<AlphanumericVersion, AlphanumericVersion>,
+#endif
     IEquatable<AlphanumericVersion>,
+#if PREVIEW
     IParseable<AlphanumericVersion>,
+#endif
     IStructuralComparable,
     IStructuralEquatable
 ```
